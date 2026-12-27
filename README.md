@@ -44,19 +44,11 @@ Test R² with PLSR:
 
 **Continuum-removed spectra**
 
-![Continuum-removed spectra](figures/spectra.png)
-
 **PLSR test results from proximal spectra**
-
-![PLSR test results](figures/plsr_test.png)
 
 **PLSR test results from EnMAP**
 
-![PLSR test results with EnMAP](figures/enmap_plsr_test.png)
-
 **Random Forest feature importance by wavelength**
-
-![Feature importance](figures/feature_importance.png)
 
 ## Notebooks
 
