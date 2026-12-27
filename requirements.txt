@@ -1,0 +1,9 @@
+notebook
+pandas
+openpyxl
+numpy
+scikit-learn>=1.4
+xgboost
+torch
+matplotlib
+seaborn

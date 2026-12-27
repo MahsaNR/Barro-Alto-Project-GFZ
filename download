@@ -1,0 +1,22 @@
+# Project data
+data/
+*.csv
+*.xlsx
+*.ods
+*.shp
+*.shx
+*.dbf
+*.prj
+*.tif
+*.bsq
+*.hdr
+*.pkl
+
+# Credentials
+.env
+*.key
+.netrc
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
