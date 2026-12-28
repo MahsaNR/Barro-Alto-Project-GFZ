@@ -1,4 +1,4 @@
-# Barro Alto: Predicting Nickel, Iron and Oxides from Hyperspectral Data
+# Barro Alto: Modeling and Mapping Geological Parameters using EnMap Hyperspectral Imagery, Spectroscopy and Machine Learning 
 
 Machine learning in Python to predict nickel (Ni), iron (Fe), magnesium oxide (MgO) and aluminium oxide (Al2O3) from proximal spectra and EnMAP hyperspectral satellite imagery, for the Barro Alto project in Brazil.
 
