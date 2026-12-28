@@ -1,5 +1,6 @@
 notebook
 pandas
+xarray
 openpyxl
 numpy
 scikit-learn>=1.4
